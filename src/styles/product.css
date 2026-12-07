@@ -1,0 +1,130 @@
+
+.product-card {
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.product-image-link {
+  display: block;
+  text-decoration: none;
+}
+
+.product-image {
+  height: 230px;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #faf9f7;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 18px;
+}
+
+.product-category {
+  color: #b17b4b;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.product-title {
+  display: block;
+  color: #292929;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  min-height: 45px;
+}
+
+.product-title:hover {
+  color: #b17b4b;
+}
+
+.product-rating {
+  margin-top: 12px;
+  color: #555555;
+  font-size: 13px;
+}
+
+.product-rating span {
+  color: #e8a23d;
+  margin-right: 5px;
+}
+
+.product-rating small {
+  color: #999999;
+  margin-left: 5px;
+}
+
+.product-bottom {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-price {
+  color: #222222;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.add-cart-btn {
+  background: #292929;
+  color: #ffffff;
+  border: none;
+  padding: 10px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.3s ease;
+}
+
+.add-cart-btn:hover {
+  background: #b17b4b;
+}
+
+.add-cart-btn:focus-visible {
+  outline: 2px solid #b17b4b;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .product-image {
+    height: 170px;
+    padding: 18px;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+
+  .product-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
