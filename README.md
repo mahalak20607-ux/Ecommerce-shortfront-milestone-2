@@ -1,4 +1,8 @@
 # ShopEase – E-Commerce Storefront
+<img width="1900" height="902" alt="Screenshot 2026-12-16 214619" src="https://github.com/user-attachments/assets/920684ee-9a1b-4238-8f0b-5dabaaf744b9" />
+<img width="1892" height="883" alt="Screenshot 2026-12-16 214642" src="https://github.com/user-attachments/assets/252cc0db-01bf-476a-a229-c23aaf6d441d" />
+<img width="1792" height="861" alt="Screenshot 2026-12-16 214708" src="https://github.com/user-attachments/assets/3896df89-6962-422e-af32-ab7aea072d51" />
+<img width="1913" height="845" alt="Screenshot 2026-12-16 214604" src="https://github.com/user-attachments/assets/163df446-e10c-4ebd-81a9-b50991cc786e" />
 
 A modern, responsive e-commerce web application built using React. ShopEase allows users to explore products, search and filter items, view product details, and manage their shopping cart.
 
