@@ -119,11 +119,7 @@ npm run dev
 http://localhost:5173/
 ```
 
-## API Integration
 
-This project uses the Fake Store API to retrieve product information.
-
-**API Base URL:** https://fakestoreapi.com
 
 | Endpoint | Description |
 |---|---|
