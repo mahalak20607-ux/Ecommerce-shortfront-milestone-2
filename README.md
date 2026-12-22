@@ -39,7 +39,7 @@ ShopEase is a frontend e-commerce application that uses the Fake Store API to di
 | Local Storage | Cart persistence |
 | Vite | Development and build tool |
 
-[https://ecommerce-shortfront-milestone-2-65.vercel.app](https://ecommerce-shortfront-milestone-2-65.vercel.app)
+live Demo: [https://ecommerce-shortfront-milestone-2-65.vercel.app](https://ecommerce-shortfront-milestone-2-65.vercel.app)
 
 ## Project Structure
 
